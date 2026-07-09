@@ -1,0 +1,43 @@
+# Links
+
+Lista bruta de recursos coletados (repositórios GitHub, skills.sh, ferramentas), sem categorização. Ver `guia-de-recursos.md` (pendente) para a versão categorizada com descrição, quando/onde usar e comando de instalação de cada um.
+
+- https://github.com/obra/superpowers
+- https://github.com/coreyhaines31/marketingskills
+- https://github.com/garrytan/gstack
+- https://github.com/alirezarezvani/claude-skills
+- https://github.com/juliusbrussee/caveman
+- https://github.com/blader/humanizer
+- https://github.com/agricidaniel/claude-seo
+- https://github.com/charlie947/social-media-skills
+- https://github.com/perplexityai/modelcontextprotocol
+- https://www.firecrawl.dev/app/playground?endpoint=scrape
+- https://github.com/glifxyz/glif-mcp-server
+- https://github.com/goabstract/Awesome-Design-Tools
+- https://github.com/voltagent/awesome-design-md
+- https://github.com/bradtraversy/design-resources-for-developers
+- https://github.com/shadcn-ui/ui
+- https://github.com/Jolg42/awesome-typography
+- https://github.com/react-figma/awesome-figma
+- https://github.com/brabadu/awesome-fonts
+- https://github.com/alexpate/awesome-design-systems
+- https://github.com/darelova/Awesome-Design-Resources-List
+- https://github.com/emilkowalski/skills
+- https://github.com/Leonxlnx/taste-skill
+- https://github.com/pbakaus/impeccable
+- https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- https://github.com/alchaincyf/huashu-design
+- https://github.com/microsoft/playwright
+- https://www.skills.sh/anthropics/skills/frontend-design
+- https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines
+- https://www.skills.sh/anthropics/skills/pptx
+- https://www.skills.sh/vercel-labs/skills/find-skills
+- https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices
+- https://www.skills.sh/mattpocock/skills/grill-me
+- https://www.skills.sh/remotion-dev/skills/remotion-best-practices
+- https://www.skills.sh/vercel-labs/agent-browser/agent-browser
+- https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices
+- https://skills.wondel.ai/skills/refactoring-ui/
+- https://skills.wondel.ai/skills/ux-heuristics/
+- https://skills.wondel.ai/skills/hooked-ux/
+- https://github.com/fonttools/fonttools
